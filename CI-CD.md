@@ -1,6 +1,6 @@
 # CI
 
-* Endpoint testing (pytest) is run at each change detected in a pull request.
+* Endpoint testing (pytest) is run at each change detected in a pull request. [testing](https://github.com/ai-hazard/AgeGuesser-1/actions/workflows/testing.yaml/badge.svg)
 
 # CD
 

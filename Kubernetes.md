@@ -6,7 +6,7 @@ The system is currently made of 4 nodes in the eu-central-1, eu-south-1, us-east
 <a href="https://ibb.co/yYPvWZF"><img src="https://i.ibb.co/MGSwMtk/aws-high-level-Page-2-4.jpg" alt="aws-high-level-Page-2-4"></a>
 </p>
 
-The cluster has been setup from scratch using [k3sup](https://github.com/alexellis/k3sup), a [k3s](https://k3s.io/) wrapper that allows you to bootstrap a cluster just using SSH.
+The k8s deployment has been setup from scratch using [k3sup](https://github.com/alexellis/k3sup), a [k3s](https://k3s.io/) wrapper that allows you to bootstrap a cluster just using SSH.
 
 # WebServer and DNS
 This is the one and only directly accessible service of the system. [Traefik](https://traefik.io/) has been the final webserver of choice, over the more classic nginx, due to its high configurability in a k8s cluster.
@@ -21,6 +21,7 @@ Publicly accessible at [backend.ageguesser.com](https://backend.ageguesser.com/)
 
 # Frontend
 Publicly accessible at [ageguesser.com](https://ageguesser.com/), is deployed using an Horizontal Pod Autoscaler (HPA), with a minimum of 1 replica and a maximum of 2.
+
 # Prometheus
 
 # Grafana

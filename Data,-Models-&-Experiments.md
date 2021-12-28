@@ -39,7 +39,7 @@ Even though we have tried the DVC experiments feature, we have decided to stick 
 <a href="https://postimg.cc/xqfvTzyQ"><img src="https://i.postimg.cc/QN50mgFF/agmlflow.png" alt="agmlflow" border="0"></a>
 </p>
 <p align="center">
-<a href="https://ibb.co/vBXF7y1"><img src="https://i.ibb.co/qnJStqB/agmlflowcomp.png" alt="agmlflowcomp" border="0"></a>
+<a href="https://postimg.cc/RqYLs0Kz"><img src="https://i.postimg.cc/vHY2mgmD/agmlflowcomp.png" alt="agmlflowcomp" border="0"></a>
 </p>
 
 # Models

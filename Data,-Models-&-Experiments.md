@@ -43,5 +43,5 @@ Even though we have tried the DVC experiments feature, we have decided to stick 
 </p>
 
 # Models
-Our models are tracked by DVC in development, then are pushed to a remote storage server when ready to be used in production.
-In order to let them be associated with a 
+Our models are tracked by DVC in development, saved remotely on Google Drive, then are pushed to a remote storage server when ready to be used in production.
+In order to let them be tracked down to an experiment, they are renamed in order to contain the id of the associated MLFlow experiment run.
